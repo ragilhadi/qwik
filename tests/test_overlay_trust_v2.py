@@ -413,7 +413,7 @@ def test_pinned_update_moves_with_to(tmp_path: Path, monkeypatch: pytest.MonkeyP
 def test_version_bumped() -> None:
     import qwik
 
-    assert qwik.__version__ == "1.3.0"
+    assert qwik.__version__ == "1.3.1"
 
 
 def test_signing_missing_binary_degrades(monkeypatch: pytest.MonkeyPatch) -> None:
